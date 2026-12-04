@@ -7,5 +7,5 @@ To install, go to preferences > general > advanced options
 
 Paste the following link in the text box: 
 ```
-https://notes.kieran.omg.lol/p/cHcJ7pOoXx
+https://cdn.jsdelivr.net/gh/PASSK3YS/teal@refs/heads/main/ext.json
 ```
